@@ -1,0 +1,1 @@
+- Constructor Injection does not working for Service Config Classes. They need to be injected using a setter method.
