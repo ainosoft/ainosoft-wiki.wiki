@@ -15,3 +15,16 @@
 1. URLs
 2. In Page Routes / Anchor Routes
 
+---
+
+### Components
+
+---
+
+### Roles / Permissions
+
+---
+
+### Actions
+
+---
