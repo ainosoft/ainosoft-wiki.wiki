@@ -1,4 +1,4 @@
-### Items Planned in this release
+## Items Planned in this release
 - Actions
 - Roles / Permissions
 - Routes
@@ -7,3 +7,11 @@
 - Discovery
 - Multi Tenancy / Deployment
 - Marketplace
+
+--- 
+
+### Routes
+#### Types
+1. URLs
+2. In Page Routes / Anchor Routes
+
