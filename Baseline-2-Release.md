@@ -1,4 +1,4 @@
-### Item Planned in this release
+### Items Planned in this release
 - Actions
 - Roles / Permissions
 - Routes
