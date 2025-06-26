@@ -5,3 +5,4 @@ A Release Script should:
 - run the tests for all the projects
 - tag all the repos with the provided tag
 - merge everything to the candidate branch
+- update the nightly deployment
