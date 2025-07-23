@@ -11,9 +11,9 @@ The `@ServiceSpec` annotation is part of the **AppOps Specification Framework** 
 Specs follow a **3-tier hierarchical model**:
 
 Spec
-└── Domain (e.g., Delivery)
-└── Type (e.g., SmallPackage)
-└── Variants (e.g., Delicate, Eatable, HasExpiry, Valuable)
+*  Domain (e.g., Delivery)
+* Type (e.g., SmallPackage)
+* Variants (e.g., Delicate, Eatable, HasExpiry, Valuable)
 
 # 🔖 `@ServiceSpec` Annotation (Java)
 
