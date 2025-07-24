@@ -1,4 +1,4 @@
-# Zerocode Service lifecycyle stages
+# Service lifecycyle stages
 * In Design
 * In Staging
 * Staged
