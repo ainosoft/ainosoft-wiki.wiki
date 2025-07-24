@@ -1,10 +1,12 @@
 # Service lifecycyle stages
-* In Design
-* In Staging
+* Created 
+* Archived
+* In Design -> build / preview 
+* In Staging -> initiated / in progress / restarted / cancelled
 * Staged
-* In Deployment
+* Available to deploy 
+* In Deployment -> initiated / in progress / cancelled 
 * Deployed
-* Is available to Deploy
 * In Production
 * In Upgrade
   1. Deployment level auto upgrade
